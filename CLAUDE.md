@@ -1,4 +1,4 @@
-# Claude Code Rules
+﻿# Claude Code Rules
 
 This file is generated during init for the selected agent.
 
@@ -208,3 +208,49 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+---
+
+## Current Project: Hackathon Phase 2 - Multi-User Web Application
+
+### Project Objective
+Transform a console application into a modern multi-user web application with persistent storage using the Agentic Dev Stack workflow.
+
+### Development Approach
+- **Workflow**: Spec-Driven Development (SDD) - Write spec → Generate plan → Break into tasks → Implement via Claude Code
+- **Constraint**: No manual coding allowed - all implementation must be done through Claude Code and the agentic workflow
+
+### Technology Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | Next.js 16+ (App Router) |
+| Backend | Python FastAPI |
+| ORM | SQLModel |
+| Database | Neon Serverless PostgreSQL |
+| Authentication | Better Auth (with JWT tokens) |
+| Spec-Driven | Claude Code + Spec-Kit Plus |
+
+### Requirements
+1. **Implement 5 Basic Level Features** (to be specified)
+2. **RESTful API Endpoints** - Backend API using FastAPI
+3. **Responsive Frontend Interface** - Modern UI with Next.js App Router
+4. **Persistent Storage** - Neon Serverless PostgreSQL database
+5. **User Authentication** - Signup/signin using Better Auth with JWT tokens
+
+### Authentication Details
+- Better Auth configured to issue JWT (JSON Web Token) tokens on user login
+- Tokens are self-contained credentials that include user information
+- Implement secure user signup and signin flows
+
+### Project Evaluation
+The project will be reviewed and judged on:
+- Quality of the spec-driven process
+- Effectiveness of prompts used
+- Number of iterations required
+- Quality of each phase (spec, plan, tasks, implementation)
+
+### Next Steps
+1. Define the 5 Basic Level features to be implemented
+2. Run `/sp.specify` to create the feature specification
+3. Follow the SDD workflow through planning, tasks, and implementation
