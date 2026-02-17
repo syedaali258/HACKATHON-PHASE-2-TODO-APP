@@ -17,6 +17,13 @@ class Settings(BaseSettings):
     ENVIRONMENT: str = "development"
     DEBUG: bool = True
 
+    # Server Configuration
+    BACKEND_PORT: int = 8000
+    BACKEND_HOST: str = "0.0.0.0"
+
+    # CORS
+    CORS_ORIGINS: str = "http://localhost:3000"
+
     class Config:
         env_file = ".env"
         case_sensitive = True
